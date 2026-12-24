@@ -1,8 +1,8 @@
 class Shed < Formula
   desc "Clears out what coding agents leave behind, and manages their tools"
   homepage "https://github.com/serhiichyipesh/shed"
-  url "https://github.com/serhiichyipesh/shed/releases/download/v1.0.0/Shed.zip"
-  sha256 "f8613fe01ee91fffe6302b62424f370730eb842ee46d3b41f9b61d23781a74fa"
+  url "https://github.com/serhiichyipesh/shed/releases/download/v1.0.1/Shed.zip"
+  sha256 "f03ca7ef47a4f539a5fb038a805aebd4ad3adfe087407d3c47f4d357977570ef"
   license "MIT"
 
   depends_on macos: :sequoia
